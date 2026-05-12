@@ -1,13 +1,205 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <title>Moja Wizytówka</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wigurr Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<header><h1>Moja Wizytówka - Portfolio</h1></header>
-<main>Moja wizytówka...</main>
-    
+
+  <div class="background-glow"></div>
+  <div class="grid"></div>
+
+  <header class="hero">
+    <div class="hero-content fade-in">
+      <p class="small-title">PROGRAMISTA • GAMEDEV • DEVELOPER</p>
+
+      <h1>
+        Wigurr
+        <span>Igor Góral</span>
+      </h1>
+
+      <p class="hero-description">
+        Tworzę aplikacje, systemy do gier oraz projekty webowe
+        z naciskiem na wydajność i nowoczesny design.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn red-btn">Projekty</a>
+        <a href="https://github.com/Wigurr" target="_blank" class="btn dark-btn">
+          GitHub
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-text">SCROLL</div>
+  </header>
+
+  <section class="about">
+    <div class="about-text hidden">
+      <p class="section-title">O MNIE</p>
+
+      <h2>
+        Buduję rzeczy,
+        <span>które mają klimat.</span>
+      </h2>
+
+      <p>
+        Specjalizuję się w tworzeniu aplikacji webowych, projektów programistycznych
+        oraz mechanik do gier RPG.
+      </p>
+
+      <p>
+        Interesuję się frontendem, JavaScriptem, C++, oraz projektowaniem
+        immersyjnych doświadczeń cyfrowych.
+      </p>
+    </div>
+
+    <div class="skills hidden">
+      <div class="skill">
+        <span>Frontend</span>
+        <div class="bar">
+          <div class="progress w90"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>JavaScript</span>
+        <div class="bar">
+          <div class="progress w85"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Game Development</span>
+        <div class="bar">
+          <div class="progress w75"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>C++</span>
+        <div class="bar">
+          <div class="progress w70"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="projects-header hidden">
+      <p class="section-title">GITHUB PROJECTS</p>
+      <h2>Moje Projekty</h2>
+    </div>
+
+    <div class="project-grid">
+
+      <div class="project-card hidden">
+        <div class="icon">⛧</div>
+
+        <h3>Gra RPG</h3>
+
+        <p>
+          Mroczne RPG z systemem psychiki, survivalem i brutalnym światem.
+        </p>
+
+        <div class="tags">
+          <span>RPG Maker MV</span>
+          <span>JavaScript</span>
+          <span>Pixel Art</span>
+        </div>
+
+        <a href="https://github.com/Wigurr/" target="_blank">
+          Repozytorium →
+        </a>
+      </div>
+
+      <div class="project-card hidden">
+        <div class="icon">⚔</div>
+
+        <h3>Quiz App</h3>
+
+        <p>
+          Dynamiczna aplikacja quizowa z timerem i systemem punktacji.
+        </p>
+
+        <div class="tags">
+          <span>JavaScript</span>
+          <span>HTML</span>
+          <span>CSS</span>
+        </div>
+
+        <a href="https://github.com/Wigurr/" target="_blank">
+          Repozytorium →
+        </a>
+      </div>
+
+      <div class="project-card hidden">
+        <div class="icon">☠</div>
+
+        <h3>Crafting Engine</h3>
+
+        <p>
+          System craftingu do gier RPG z obsługą ekonomii i receptur.
+        </p>
+
+        <div class="tags">
+          <span>C++</span>
+          <span>JSON</span>
+          <span>GameDev</span>
+        </div>
+
+        <a href="https://github.com/Wigurr/" target="_blank">
+          Repozytorium →
+        </a>
+      </div>
+
+    </div>
+  </section>
+  <section class="contact">
+    <div class="contact-content hidden">
+      <p class="section-title">KONTAKT</p>
+
+      <h2>Skontaktuj się ze mną</h2>
+
+      <p class="contact-description">
+        Masz pomysł na projekt, współpracę albo po prostu chcesz pogadać o programowaniu lub gamedevie?
+      </p>
+
+      <div class="contact-links">
+        <a href="mailto:wigurs33@gmail.com" class="contact-card">
+          <span class="contact-icon">✉</span>
+          <div>
+            <h3>Email</h3>
+            <p>wigurs33@gmail.com</p>
+          </div>
+        </a>
+
+        <a href="https://github.com/Wigurr" target="_blank" class="contact-card">
+          <span class="contact-icon">⚡</span>
+          <div>
+            <h3>GitHub</h3>
+            <p>github.com/Wigurr</p>
+          </div>
+        </a>
+
+        <a href="https://www.facebook.com/igor.goral.902" target="_blank" class="contact-card">
+          <span class="contact-icon">☠</span>
+          <div>
+            <h3>Facebook</h3>
+            <p>facebook.com/twojprofil</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Igor Góral — Developer Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
